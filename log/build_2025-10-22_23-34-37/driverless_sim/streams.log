@@ -1,0 +1,69 @@
+[0.037s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/driverless_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim
+[0.425s] -- The C compiler identification is GNU 13.3.0
+[1.971s] -- The CXX compiler identification is GNU 13.3.0
+[3.078s] -- Detecting C compiler ABI info
+[3.491s] -- Detecting C compiler ABI info - done
+[3.507s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.507s] -- Detecting C compile features
+[3.508s] -- Detecting C compile features - done
+[3.645s] -- Detecting CXX compiler ABI info
+[4.026s] -- Detecting CXX compiler ABI info - done
+[4.045s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.046s] -- Detecting CXX compile features
+[4.047s] -- Detecting CXX compile features - done
+[4.065s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.345s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.990s] -- Configuring done (4.9s)
+[4.999s] -- Generating done (0.0s)
+[5.001s] [33mCMake Warning:
+[5.001s]   Manually-specified variables were not used by the project:
+[5.001s] 
+[5.001s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[5.001s]     CATKIN_SYMLINK_INSTALL
+[5.002s] 
+[5.002s] [0m
+[5.005s] -- Build files have been written to: /home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim
+[5.017s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/driverless_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim
+[5.020s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim -- -j8 -l8
+[5.108s] Built target ament_cmake_python_copy_driverless_sim
+[5.555s] running egg_info
+[5.557s] creating driverless_sim.egg-info
+[5.595s] writing driverless_sim.egg-info/PKG-INFO
+[5.595s] writing dependency_links to driverless_sim.egg-info/dependency_links.txt
+[5.595s] writing top-level names to driverless_sim.egg-info/top_level.txt
+[5.596s] writing manifest file 'driverless_sim.egg-info/SOURCES.txt'
+[5.704s] reading manifest file 'driverless_sim.egg-info/SOURCES.txt'
+[5.705s] writing manifest file 'driverless_sim.egg-info/SOURCES.txt'
+[5.758s] Built target ament_cmake_python_build_driverless_sim_egg
+[5.775s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim -- -j8 -l8
+[5.791s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim
+[5.803s] -- Install configuration: ""
+[5.805s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/pythonpath.sh
+[5.806s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/pythonpath.dsv
+[5.806s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim-0.0.1-py3.12.egg-info
+[5.812s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim-0.0.1-py3.12.egg-info/dependency_links.txt
+[5.813s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim-0.0.1-py3.12.egg-info/top_level.txt
+[5.814s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim-0.0.1-py3.12.egg-info/PKG-INFO
+[5.814s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim-0.0.1-py3.12.egg-info/SOURCES.txt
+[5.815s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim
+[5.815s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim/simulation.launch.py
+[5.815s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim/__init__.py
+[5.885s] Listing '/home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim'...
+[5.885s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim/__init__.py'...
+[5.885s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/lib/python3.12/site-packages/driverless_sim/simulation.launch.py'...
+[5.895s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/ament_index/resource_index/package_run_dependencies/driverless_sim
+[5.895s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/ament_index/resource_index/parent_prefix_path/driverless_sim
+[5.896s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/ament_prefix_path.sh
+[5.896s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/ament_prefix_path.dsv
+[5.897s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/path.sh
+[5.897s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/environment/path.dsv
+[5.897s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/local_setup.bash
+[5.898s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/local_setup.sh
+[5.898s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/local_setup.zsh
+[5.899s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/local_setup.dsv
+[5.899s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/package.dsv
+[5.899s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/ament_index/resource_index/packages/driverless_sim
+[5.900s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/cmake/driverless_simConfig.cmake
+[5.900s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/cmake/driverless_simConfig-version.cmake
+[5.901s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/driverless_sim/share/driverless_sim/package.xml
+[5.909s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/driverless_sim

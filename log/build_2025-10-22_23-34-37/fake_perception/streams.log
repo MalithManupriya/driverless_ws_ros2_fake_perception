@@ -1,0 +1,69 @@
+[0.024s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/fake_perception -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/fake_perception
+[0.406s] -- The C compiler identification is GNU 13.3.0
+[2.031s] -- The CXX compiler identification is GNU 13.3.0
+[3.221s] -- Detecting C compiler ABI info
+[3.644s] -- Detecting C compiler ABI info - done
+[3.660s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.660s] -- Detecting C compile features
+[3.661s] -- Detecting C compile features - done
+[3.824s] -- Detecting CXX compiler ABI info
+[4.295s] -- Detecting CXX compiler ABI info - done
+[4.314s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.314s] -- Detecting CXX compile features
+[4.316s] -- Detecting CXX compile features - done
+[4.322s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.595s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.206s] -- Configuring done (5.1s)
+[5.215s] -- Generating done (0.0s)
+[5.217s] [33mCMake Warning:
+[5.217s]   Manually-specified variables were not used by the project:
+[5.217s] 
+[5.217s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[5.218s]     CATKIN_SYMLINK_INSTALL
+[5.218s] 
+[5.218s] [0m
+[5.220s] -- Build files have been written to: /home/malith/driverless_ws_ros2_fake_perception/build/fake_perception
+[5.231s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/fake_perception -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/fake_perception
+[5.232s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/fake_perception -- -j8 -l8
+[5.320s] Built target ament_cmake_python_copy_fake_perception
+[5.759s] running egg_info
+[5.761s] creating fake_perception.egg-info
+[5.803s] writing fake_perception.egg-info/PKG-INFO
+[5.803s] writing dependency_links to fake_perception.egg-info/dependency_links.txt
+[5.808s] writing top-level names to fake_perception.egg-info/top_level.txt
+[5.808s] writing manifest file 'fake_perception.egg-info/SOURCES.txt'
+[5.916s] reading manifest file 'fake_perception.egg-info/SOURCES.txt'
+[5.919s] writing manifest file 'fake_perception.egg-info/SOURCES.txt'
+[5.969s] Built target ament_cmake_python_build_fake_perception_egg
+[6.000s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/fake_perception -- -j8 -l8
+[6.002s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/fake_perception
+[6.013s] -- Install configuration: ""
+[6.014s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/pythonpath.sh
+[6.014s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/pythonpath.dsv
+[6.014s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception-0.0.1-py3.12.egg-info
+[6.015s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception-0.0.1-py3.12.egg-info/dependency_links.txt
+[6.015s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception-0.0.1-py3.12.egg-info/top_level.txt
+[6.015s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception-0.0.1-py3.12.egg-info/PKG-INFO
+[6.016s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception-0.0.1-py3.12.egg-info/SOURCES.txt
+[6.016s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception
+[6.016s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception/fake_cone_publisher.py
+[6.016s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception/__init__.py
+[6.063s] Listing '/home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception'...
+[6.063s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception/__init__.py'...
+[6.063s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/lib/python3.12/site-packages/fake_perception/fake_cone_publisher.py'...
+[6.070s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/ament_index/resource_index/package_run_dependencies/fake_perception
+[6.070s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/ament_index/resource_index/parent_prefix_path/fake_perception
+[6.070s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/ament_prefix_path.sh
+[6.070s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/ament_prefix_path.dsv
+[6.071s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/path.sh
+[6.071s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/environment/path.dsv
+[6.071s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/local_setup.bash
+[6.072s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/local_setup.sh
+[6.072s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/local_setup.zsh
+[6.072s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/local_setup.dsv
+[6.073s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/package.dsv
+[6.073s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/ament_index/resource_index/packages/fake_perception
+[6.073s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/cmake/fake_perceptionConfig.cmake
+[6.074s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/cmake/fake_perceptionConfig-version.cmake
+[6.074s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/fake_perception/share/fake_perception/package.xml
+[6.076s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/fake_perception' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/fake_perception

@@ -1,0 +1,70 @@
+[0.026s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/eval -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/eval
+[0.410s] -- The C compiler identification is GNU 13.3.0
+[1.761s] -- The CXX compiler identification is GNU 13.3.0
+[2.889s] -- Detecting C compiler ABI info
+[3.383s] -- Detecting C compiler ABI info - done
+[3.403s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.404s] -- Detecting C compile features
+[3.405s] -- Detecting C compile features - done
+[3.629s] -- Detecting CXX compiler ABI info
+[4.106s] -- Detecting CXX compiler ABI info - done
+[4.125s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.126s] -- Detecting CXX compile features
+[4.127s] -- Detecting CXX compile features - done
+[4.133s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.418s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.048s] -- Configuring done (5.0s)
+[5.055s] -- Generating done (0.0s)
+[5.057s] [33mCMake Warning:
+[5.057s]   Manually-specified variables were not used by the project:
+[5.057s] 
+[5.058s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[5.058s]     CATKIN_SYMLINK_INSTALL
+[5.058s] 
+[5.058s] [0m
+[5.060s] -- Build files have been written to: /home/malith/driverless_ws_ros2_fake_perception/build/eval
+[5.068s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval' returned '0': /usr/bin/cmake /home/malith/driverless_ws_ros2_fake_perception/src/eval -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/malith/driverless_ws_ros2_fake_perception/install/eval
+[5.070s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/eval -- -j8 -l8
+[5.152s] Built target ament_cmake_python_copy_eval
+[5.599s] running egg_info
+[5.601s] creating eval.egg-info
+[5.638s] writing eval.egg-info/PKG-INFO
+[5.638s] writing dependency_links to eval.egg-info/dependency_links.txt
+[5.639s] writing top-level names to eval.egg-info/top_level.txt
+[5.639s] writing manifest file 'eval.egg-info/SOURCES.txt'
+[5.752s] reading manifest file 'eval.egg-info/SOURCES.txt'
+[5.753s] writing manifest file 'eval.egg-info/SOURCES.txt'
+[5.806s] Built target ament_cmake_python_build_eval_egg
+[5.827s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval' returned '0': /usr/bin/cmake --build /home/malith/driverless_ws_ros2_fake_perception/build/eval -- -j8 -l8
+[5.829s] Invoking command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/eval
+[5.842s] -- Install configuration: ""
+[5.843s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/pythonpath.sh
+[5.843s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/pythonpath.dsv
+[5.844s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info
+[5.844s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/dependency_links.txt
+[5.844s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/top_level.txt
+[5.844s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/PKG-INFO
+[5.845s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval-0.0.1-py3.12.egg-info/SOURCES.txt
+[5.845s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval
+[5.845s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval/nav_eval.py
+[5.846s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval/detection_eval.ipynb
+[5.846s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval/__init__.py
+[5.911s] Listing '/home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval'...
+[5.912s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval/__init__.py'...
+[5.912s] Compiling '/home/malith/driverless_ws_ros2_fake_perception/install/eval/lib/python3.12/site-packages/eval/nav_eval.py'...
+[5.924s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/ament_index/resource_index/package_run_dependencies/eval
+[5.925s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/ament_index/resource_index/parent_prefix_path/eval
+[5.925s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/ament_prefix_path.sh
+[5.925s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/ament_prefix_path.dsv
+[5.926s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/path.sh
+[5.926s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/environment/path.dsv
+[5.927s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/local_setup.bash
+[5.927s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/local_setup.sh
+[5.927s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/local_setup.zsh
+[5.927s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/local_setup.dsv
+[5.928s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/package.dsv
+[5.928s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/ament_index/resource_index/packages/eval
+[5.928s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/cmake/evalConfig.cmake
+[5.929s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/cmake/evalConfig-version.cmake
+[5.930s] -- Installing: /home/malith/driverless_ws_ros2_fake_perception/install/eval/share/eval/package.xml
+[5.954s] Invoked command in '/home/malith/driverless_ws_ros2_fake_perception/build/eval' returned '0': /usr/bin/cmake --install /home/malith/driverless_ws_ros2_fake_perception/build/eval

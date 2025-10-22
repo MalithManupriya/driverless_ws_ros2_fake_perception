@@ -1,0 +1,7 @@
+setup.py
+fake_perception/__init__.py
+fake_perception/fake_cone_publisher.py
+fake_perception.egg-info/PKG-INFO
+fake_perception.egg-info/SOURCES.txt
+fake_perception.egg-info/dependency_links.txt
+fake_perception.egg-info/top_level.txt
